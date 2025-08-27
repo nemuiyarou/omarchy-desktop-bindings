@@ -1,0 +1,16 @@
+{
+  "name": "Desktop Enhanced",
+  "description": "Enhanced bindings for desktop users with full keyboards and numpads",
+  "author": "nemuiyarou",
+  "version": "1.0.0",
+  "target_users": ["desktop", "numpad", "power-user"],
+  "repository": "https://github.com/nemuiyarou/omarchy-enhanced-bindings",
+  "features": [
+    "VSCode Cline extension support",
+    "Relative workspace navigation",
+    "Enhanced application shortcuts",
+    "Power user optimizations"
+  ],
+  "conflicts": [],
+  "overrides": ["tiling", "applications", "system"]
+}
